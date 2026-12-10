@@ -1,7 +1,7 @@
 {
   "dealership": "Chilliwack Volkswagen",
-  "generated_at": "2026-12-10T12:05:05",
-  "vehicle_count": 212,
+  "generated_at": "2026-12-10T12:12:04",
+  "vehicle_count": 223,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1363,36 +1363,35 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Volkswagen Atlas Cross Sport ",
+      "name": "2026 Volkswagen Atlas Cross Sportin Chilliwack",
       "vin": "1V2BC2CA4TC220369",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/76fa0578799d.html",
       "year": 2026,
       "make": "Volkswagen",
-      "model": "Atlas Cross Sport",
+      "model": "Atlas",
       "condition": "new",
-      "price": 59845.0,
+      "price": 52455.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Volkswagen Golf GTI ",
-      "vin": "WVWME7CD8TW266393",
+      "name": "2026 Volkswagen Golf GTIin Chilliwack",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/b5fb28c39f60.html",
       "year": 2026,
       "make": "Volkswagen",
-      "model": "Golf GTI",
+      "model": "Golf",
       "condition": "new",
-      "price": 40445.0,
+      "price": 39455.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Volkswagen Golf R ",
+      "name": "2026 Volkswagen Golf Rin Chilliwack",
       "vin": "WVWKF7CD3TW238036",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/0205457ec0ee.html",
       "year": 2026,
       "make": "Volkswagen",
-      "model": "Golf R",
+      "model": "Golf",
       "condition": "new",
-      "price": 59745.0,
+      "price": 52155.0,
       "price_currency": "CAD"
     },
     {
@@ -1459,6 +1458,33 @@
       "condition": "new"
     },
     {
+      "name": "New 2026 Volkswagen Atlas Cross Sport Execlinein Chilliwack",
+      "vin": "1V2FC2CA1TC240788",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/40a5eb35e81c.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Atlas Cross Sport",
+      "condition": "new"
+    },
+    {
+      "name": "New 2026 Volkswagen Atlas Cross Sport Execlinein Chilliwack",
+      "vin": "1V2FC2CA1TC241844",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/3f8dc7b5562e.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Atlas Cross Sport",
+      "condition": "new"
+    },
+    {
+      "name": "New 2026 Volkswagen Atlas Cross Sport Execlinein Chilliwack",
+      "vin": "1V2FC2CA3TC241859",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/f339185ef7c3.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Atlas Cross Sport",
+      "condition": "new"
+    },
+    {
       "name": "New 2026 Volkswagen Golf GTIin Chilliwack",
       "vin": "WVWME7CD8TW266393",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/131e11880232.html",
@@ -1514,17 +1540,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Volkswagen Jetta Comfortlinein Chilliwack",
-      "vin": "3VWEW7BU2TM076220",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/9e00483f1c43.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "new",
-      "price": 32145.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Volkswagen Jetta Trendlinein Chilliwack",
       "vin": "3VWCW7BU9TM067876",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/8fcd6ad88733.html",
@@ -1539,6 +1554,61 @@
       "name": "New 2026 Volkswagen Jetta Trendlinein Chilliwack",
       "vin": "3VWCW7BU1TM068116",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/f096e7cfdefc.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "new",
+      "price": 29645.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Volkswagen Jetta Trendlinein Chilliwack",
+      "vin": "3VWCW7BU7TM080304",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/f2c5cb5fa2a9.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "new",
+      "price": 29645.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Volkswagen Jetta Trendlinein Chilliwack",
+      "vin": "3VWCW7BU5TM068023",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/6e1eedd0010b.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "new",
+      "price": 29645.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Volkswagen Jetta Trendlinein Chilliwack",
+      "vin": "3VWCW7BU7TM080674",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/36ffe1142fb3.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "new",
+      "price": 29645.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Volkswagen Jetta Trendlinein Chilliwack",
+      "vin": "3VWCW7BU7TM078939",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/85a08a238b1a.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "new",
+      "price": 29645.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Volkswagen Jetta Trendlinein Chilliwack",
+      "vin": "3VWCW7BU2TM080257",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/95a5d01aabab.html",
       "year": 2026,
       "make": "Volkswagen",
       "model": "Jetta",
@@ -1746,6 +1816,15 @@
       "condition": "new"
     },
     {
+      "name": "New 2026 Volkswagen Tiguan Comfortlinein Chilliwack",
+      "vin": "3VVER7RMXTM173327",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/23bb25223b53.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "new"
+    },
+    {
       "name": "2027 Volkswagen Atlas ",
       "vin": "1V2D53DH9VC502224",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/da1db9a57911.html",
@@ -1878,6 +1957,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2027 Volkswagen Jetta Comfortlinein Chilliwack",
+      "vin": "3VWEW7BU9VM021993",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/b0fac858824a.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "new",
+      "price": 32495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Jetta Comfortlinein Chilliwack",
+      "vin": "3VWEW7BUXVM023915",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/3688f7817f2c.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "new",
+      "price": 31995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2027 Volkswagen Jetta GLIin Chilliwack",
       "vin": "3VW2M7BU4VM007718",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/20a8423ec100.html",
@@ -1907,6 +2008,17 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "new"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortline Black Editionin Chilliwack",
+      "vin": "3VV2D7B28VM006915",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/a8ff9da7bc91.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 41170.0,
+      "price_currency": "CAD"
     },
     {
       "name": "New 2027 Volkswagen Tiguan Trendlinein Chilliwack",
