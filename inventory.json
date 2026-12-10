@@ -1,15 +1,16 @@
 {
   "dealership": "Chilliwack Volkswagen",
-  "generated_at": "2026-11-18T19:20:19",
-  "vehicle_count": 192,
+  "generated_at": "2026-12-10T12:05:05",
+  "vehicle_count": 212,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "Volkswagen Westfalia 1977 for salein Chilliwack",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/22e9d379865f.html",
+      "name": "Volkswagen Golf 1999 for salein Chilliwack",
+      "vin": "WVWGA31JXXW438360",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/21b0f6594799.html",
       "condition": "used",
-      "price": 10995.0,
+      "price": 6995.0,
       "price_currency": "CAD"
     },
     {
@@ -21,11 +22,59 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Honda CR-V 2007 for salein Chilliwack",
+      "vin": "5J6RE48717L810919",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/31b89806b37b.html",
+      "condition": "used",
+      "price": 9995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Golf 2010 for salein Chilliwack",
+      "vin": "WVWDA7AJ5AW149730",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/faff77697cbe.html",
+      "condition": "used",
+      "price": 3995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "MINI Cooper Hardtop 2011 for salein Chilliwack",
+      "vin": "WMWSU3C50BT099259",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/27e1ea631952.html",
+      "condition": "used",
+      "price": 6995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Chevrolet Sonic 2013 for salein Chilliwack",
       "vin": "1G1JC5SH4D4197936",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/24a585dc26f1.html",
       "condition": "used",
       "price": 3995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Rogue 2013 for salein Chilliwack",
+      "vin": "JN8AS5MV5DW130641",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/224dba72cec2.html",
+      "condition": "used",
+      "price": 7995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Santa Fe Sport 2014 for salein Chilliwack",
+      "vin": "5XYZUDLB9EG149735",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/1e45a2fe3e66.html",
+      "condition": "used",
+      "price": 11995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Silverado 1500 2015 for salein Chilliwack",
+      "vin": "3GCUKREC0FG256212",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/fc205789692d.html",
+      "condition": "used",
+      "price": 9995.0,
       "price_currency": "CAD"
     },
     {
@@ -37,43 +86,111 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Subaru XV Crosstrek 2015 for salein Chilliwack",
+      "vin": "JF2GPADC5F8248843",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/db0513df54fe.html",
+      "condition": "used",
+      "price": 14995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Jetta 2015 for salein Chilliwack",
+      "vin": "3VW2K7AJ0FM203976",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/2c6b0143966c.html",
+      "condition": "used",
+      "price": 8995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Tiguan 2015 for salein Chilliwack",
+      "vin": "WVGJV7AX6FW542134",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/0c8b2facef01.html",
+      "condition": "used",
+      "price": 6995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Fusion 2016 for salein Chilliwack",
+      "vin": "3FA6P0LU0GR178494",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/52cd92f81e8b.html",
+      "condition": "used",
+      "price": 5995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Veloster 2016 for salein Chilliwack",
+      "vin": "KMHTC6AD2GU277773",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/1844b689ea33.html",
+      "condition": "used",
+      "price": 7995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Jaguar XJ 2016 for salein Chilliwack",
       "vin": "SAJXJ1CD6G8V96227",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/45385fcaeed0.html",
       "condition": "used",
-      "price": 19995.0,
+      "price": 17995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Golf 2017 for salein Chilliwack",
-      "vin": "3VW817AU6HM001542",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/5dc2991c0ccf.html",
+      "name": "Volkswagen Jetta 2016 for salein Chilliwack",
+      "vin": "3VW267AJXGM337738",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/304685133bbb.html",
       "condition": "used",
-      "price": 15995.0,
+      "price": 9995.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Tiguan 2016 for salein Chilliwack",
+      "vin": "WVGJV7AX3GW594127",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/afdccaecd7a3.html",
+      "condition": "used",
+      "price": 7995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Escape 2017 for salein Chilliwack",
+      "vin": "1FMCU0GD1HUB09478",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/d9520f5f4819.html",
+      "condition": "used",
+      "price": 17995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Honda Accord Sedan 2017 for salein Chilliwack",
+      "vin": "1HGCR3F99HA800796",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/341e760419fa.html",
+      "condition": "used"
     },
     {
       "name": "Buick Enclave 2018 for salein Chilliwack",
       "vin": "5GAERBKW9JJ124077",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/9ef2c42f8757.html",
       "condition": "used",
-      "price": 16995.0,
+      "price": 14995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Honda CR-V 2018 for salein Chilliwack",
-      "vin": "2HKRW2H91JH150689",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/6b1654072b35.html",
+      "name": "Mazda CX-5 2018 for salein Chilliwack",
+      "vin": "JM3KFBDMXJ0352043",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/512a216859ed.html",
       "condition": "used",
-      "price": 18995.0,
+      "price": 19995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Passat 2018 for salein Chilliwack",
-      "vin": "1VWBA7A34JC037475",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/a3b65e109354.html",
+      "name": "Volkswagen Atlas 2018 for salein Chilliwack",
+      "vin": "1V2NR2CAXJC551787",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/4853429077fe.html",
+      "condition": "used"
+    },
+    {
+      "name": "Volkswagen Tiguan 2018 for salein Chilliwack",
+      "vin": "3VV4B7AX7JM147982",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/943588e5b8db.html",
       "condition": "used",
-      "price": 20995.0,
+      "price": 22995.0,
       "price_currency": "CAD"
     },
     {
@@ -82,6 +199,22 @@
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/f30ef92e93e5.html",
       "condition": "used",
       "price": 14995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Sorento 2019 for salein Chilliwack",
+      "vin": "5XYPKDA59KG482071",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/1ffc45c335db.html",
+      "condition": "used",
+      "price": 7995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Kicks 2019 for salein Chilliwack",
+      "vin": "3N1CP5CU4KL550718",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/33cdbfbb5c51.html",
+      "condition": "used",
+      "price": 15995.0,
       "price_currency": "CAD"
     },
     {
@@ -99,11 +232,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Golf SportWagen 2019 for salein Chilliwack",
-      "vin": "3VW117AU0KM519431",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/a9497e75d267.html",
+      "name": "Volkswagen Golf GTI 2019 for salein Chilliwack",
+      "vin": "3VW5T7AU5KM021883",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/e8a616b97e31.html",
       "condition": "used",
-      "price": 16995.0,
+      "price": 22995.0,
       "price_currency": "CAD"
     },
     {
@@ -111,7 +244,15 @@
       "vin": "3VWE57BU5KM168097",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/5b8b0925f7cf.html",
       "condition": "used",
-      "price": 24995.0,
+      "price": 19995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Tiguan 2019 for salein Chilliwack",
+      "vin": "3VV4B7AX5KM169626",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/c54d2ef488cf.html",
+      "condition": "used",
+      "price": 19995.0,
       "price_currency": "CAD"
     },
     {
@@ -120,14 +261,6 @@
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/154d19aad0b2.html",
       "condition": "used",
       "price": 43995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Ford Fusion Hybrid 2020 for salein Chilliwack",
-      "vin": "3FA6P0RU7LR207118",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/35fe7b30d329.html",
-      "condition": "used",
-      "price": 19995.0,
       "price_currency": "CAD"
     },
     {
@@ -148,18 +281,18 @@
     },
     {
       "name": "Volkswagen Tiguan 2020 for salein Chilliwack",
-      "vin": "3VV4B7AXXLM042128",
+      "vin": "3VV0B7AX4LM075785",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/3fe2a2ffeeb9.html",
       "condition": "used",
-      "price": 28995.0,
+      "price": 17995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Jeep Grand Cherokee 2021 for salein Chilliwack",
-      "vin": "1C4RJFBG0MC701515",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/6a8fa46daab2.html",
+      "name": "Volkswagen Atlas Cross Sport 2021 for salein Chilliwack",
+      "vin": "1V2BC2CAXMC237050",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/e3bc2640b898.html",
       "condition": "used",
-      "price": 35995.0,
+      "price": 27995.0,
       "price_currency": "CAD"
     },
     {
@@ -167,29 +300,47 @@
       "vin": "WVGUNPE20MP061850",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/f01ba57f2d0d.html",
       "condition": "used",
-      "price": 31995.0,
+      "price": 28995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Tiguan 2021 for salein Chilliwack",
+      "vin": "3VV2B7AXXMM076403",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/ef3ed4ec2dc8.html",
+      "condition": "used",
+      "price": 24995.0,
       "price_currency": "CAD"
     },
     {
       "name": "Chevrolet Silverado 1500 2022 for salein Chilliwack",
       "vin": "3GCUDFET3NG638306",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/2922b1f90ba3.html",
-      "condition": "used"
+      "condition": "used",
+      "price": 43995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "GMC Yukon 2022 for salein Chilliwack",
+      "vin": "1GKS2AKD7NR301042",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/9950186b7a4f.html",
+      "condition": "used",
+      "price": 50995.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Jeep Wrangler 4xe 2022 for salein Chilliwack",
       "vin": "1C4JJXP6XNW127833",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/45d1350db5e4.html",
       "condition": "used",
-      "price": 37995.0,
+      "price": 34995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Taos 2022 for salein Chilliwack",
-      "vin": "3VV2X7B20NM079557",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/10611779d450.html",
+      "name": "Volkswagen Atlas 2022 for salein Chilliwack",
+      "vin": "1V2FR2CA4NC560110",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/0f02f56e5d65.html",
       "condition": "used",
-      "price": 21995.0,
+      "price": 38995.0,
       "price_currency": "CAD"
     },
     {
@@ -229,7 +380,7 @@
       "vin": "5LMCJ1DA0PUL19588",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/ce12444c5fb7.html",
       "condition": "used",
-      "price": 36995.0,
+      "price": 33995.0,
       "price_currency": "CAD"
     },
     {
@@ -237,13 +388,13 @@
       "vin": "JA4AHUAU4PU603066",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/d8e139842620.html",
       "condition": "used",
-      "price": 20995.0,
+      "price": 21995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Porsche 911 2023 for salein Chilliwack",
+      "name": "Porsche 911 Carrera 4S Cabriolet 2023 for salein Chilliwack",
       "vin": "WP0CB2A92PS247650",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/835565f18e77.html",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/b540cfca9995.html",
       "condition": "used",
       "price": 189995.0,
       "price_currency": "CAD"
@@ -253,7 +404,7 @@
       "vin": "1V2SR2CA1PC530967",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/d56afd5dba6d.html",
       "condition": "used",
-      "price": 41995.0,
+      "price": 36995.0,
       "price_currency": "CAD"
     },
     {
@@ -263,6 +414,12 @@
       "condition": "used",
       "price": 17995.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Tiguan 2023 for salein Chilliwack",
+      "vin": "3VV8B7AX2PM096319",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/9d2fceaf6b19.html",
+      "condition": "used"
     },
     {
       "name": "Chevrolet Colorado 2024 for salein Chilliwack",
@@ -302,6 +459,14 @@
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/54f584f5f16a.html",
       "condition": "used",
       "price": 28995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus RX 2024 for salein Chilliwack",
+      "vin": "2T2BBMCA0RC041841",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/bc36ca6e12ee.html",
+      "condition": "used",
+      "price": 49995.0,
       "price_currency": "CAD"
     },
     {
@@ -361,6 +526,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Ford Bronco 2025 for salein Chilliwack",
+      "vin": "1FMEE8BP5SLA69425",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/83e3a2154cfd.html",
+      "condition": "used",
+      "price": 59995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Ford Escape 2025 for salein Chilliwack",
       "vin": "1FMCU9JA3SUA94119",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/5ac10dcfe0dc.html",
@@ -374,22 +547,6 @@
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/b89b9a42618d.html",
       "condition": "used",
       "price": 49995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "GMC Yukon XL 2025 for salein Chilliwack",
-      "vin": "1GKS2JRL2SR169123",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/d9419937f43e.html",
-      "condition": "used",
-      "price": 92995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Honda CR-V Hybrid 2025 for salein Chilliwack",
-      "vin": "2HKRS6H76SH219086",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/632f1d70da13.html",
-      "condition": "used",
-      "price": 44995.0,
       "price_currency": "CAD"
     },
     {
@@ -409,27 +566,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus UX 2025 for salein Chilliwack",
-      "vin": "JTHUCJDH7S2000727",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/97787f42fcc3.html",
-      "condition": "used",
-      "price": 41995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda CX-70 MHEV 2025 for salein Chilliwack",
       "vin": "JM3KJDHD8S1122162",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/156b58cfab7b.html",
       "condition": "used",
       "price": 38995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mitsubishi Outlander 2025 for salein Chilliwack",
-      "vin": "JA4J4UA85SZ626883",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/3caf3cd306a1.html",
-      "condition": "used",
-      "price": 29995.0,
       "price_currency": "CAD"
     },
     {
@@ -441,6 +582,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Volkswagen Golf R 2025 for salein Chilliwack",
+      "vin": "WVWKB7CD5SW239960",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/181bb418563e.html",
+      "condition": "used",
+      "price": 51995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Volkswagen Jetta 2025 for salein Chilliwack",
       "vin": "3VWEX7BU4SM092530",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/ebfb682fbbb9.html",
@@ -449,27 +598,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Taos 2025 for salein Chilliwack",
-      "vin": "3VV4C7B23SM020339",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/746bffff6484.html",
-      "condition": "used",
-      "price": 30995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Volkswagen Tiguan 2025 for salein Chilliwack",
       "vin": "3VVBR7RM1SM046242",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/170afdebac5e.html",
       "condition": "used",
       "price": 35995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Volvo V60 2025 for salein Chilliwack",
-      "vin": "YV4L12WL6S2146740",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/f91d8f8a81f0.html",
-      "condition": "used",
-      "price": 42995.0,
       "price_currency": "CAD"
     },
     {
@@ -529,11 +662,33 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Toyota Corolla Cross 2026 for salein Chilliwack",
+      "vin": "7MUCAABG1TV172782",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/d273e85590a7.html",
+      "condition": "used"
+    },
+    {
       "name": "Volkswagen Atlas 2026 for salein Chilliwack",
       "vin": "1V2FN2CA4TC543977",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/b3210a8ad97b.html",
       "condition": "used",
       "price": 64445.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Taos 2026 for salein Chilliwack",
+      "vin": "3VV2C7B2XTM023649",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/1840216ae846.html",
+      "condition": "used",
+      "price": 29995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Tiguan 2026 for salein Chilliwack",
+      "vin": "3VVGR7RM6TM053162",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/c0b6c0fd1fa2.html",
+      "condition": "used",
+      "price": 39995.0,
       "price_currency": "CAD"
     },
     {
@@ -633,122 +788,90 @@
       "price_currency": "CAD"
     },
     {
-      "name": "1977 Volkswagen Westfaliain Chilliwack",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/80ba2009b2a4.html",
-      "year": 1977,
-      "make": "Volkswagen",
-      "model": "Westfaliain Chilliwack",
-      "condition": "used",
-      "price": 10995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2004 Pontiac Sunfire BASEin Chilliwack",
-      "vin": "3G2JB52F14S109177",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/2f428ba2bc83.html",
-      "year": 2004,
-      "make": "Pontiac",
-      "model": "Sunfire BASEin Chilliwack",
-      "condition": "used",
-      "price": 3995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2013 Chevrolet Sonic LTin Chilliwack",
-      "vin": "1G1JC5SH4D4197936",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/a06e2d1cc371.html",
-      "year": 2013,
-      "make": "Chevrolet",
-      "model": "Sonic",
-      "condition": "used",
-      "price": 3995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Jeep Wrangler Saharain Chilliwack",
-      "vin": "1C4BJWEG3FL638135",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/cbe80a469da6.html",
-      "year": 2015,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "used",
-      "price": 15995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Jaguar XJin Chilliwack",
-      "vin": "SAJXJ1CD6G8V96227",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/3a481d1f4b06.html",
-      "year": 2016,
-      "make": "Jaguar",
-      "model": "XJin Chilliwack",
-      "condition": "used",
-      "price": 19995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Volkswagen Golf Trendlinein Chilliwack",
-      "vin": "3VW817AU6HM001542",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/cf5d36322efa.html",
-      "year": 2017,
+      "name": "1999 Volkswagen Golf GLSin Chilliwack",
+      "vin": "WVWGA31JXXW438360",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/d87aada837fc.html",
+      "year": 1999,
       "make": "Volkswagen",
       "model": "Golf",
       "condition": "used",
-      "price": 15995.0,
+      "price": 6995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Buick Enclave Essencein Chilliwack",
-      "vin": "5GAERBKW9JJ124077",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/0017d1fa8f69.html",
-      "year": 2018,
-      "make": "Buick",
-      "model": "Enclave",
+      "name": "2010 Volkswagen Golf 2.5in Chilliwack",
+      "vin": "WVWDA7AJ5AW149730",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/c67706d431ca.html",
+      "year": 2010,
+      "make": "Volkswagen",
+      "model": "Golf",
       "condition": "used",
-      "price": 16995.0,
+      "price": 3995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Honda CR-V Touringin Chilliwack",
-      "vin": "2HKRW2H91JH150689",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/56c259f656dd.html",
-      "year": 2018,
-      "make": "Honda",
-      "model": "CR-V",
+      "name": "2015 Volkswagen Jettain Chilliwack",
+      "vin": "3VW2K7AJ0FM203976",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/656400333748.html",
+      "year": 2015,
+      "make": "Volkswagen",
+      "model": "Jettain Chilliwack",
       "condition": "used",
-      "price": 18995.0,
+      "price": 8995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Volkswagen Passat Comfortline Autoin Chilliwack",
-      "vin": "1VWBA7A34JC037475",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/4a7f82399456.html",
+      "name": "2015 Volkswagen Tiguan Trendlinein Chilliwack",
+      "vin": "WVGJV7AX6FW542134",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/f090074f0436.html",
+      "year": 2015,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used",
+      "price": 6995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2016 Volkswagen Jetta Sin Chilliwack",
+      "vin": "3VW267AJXGM337738",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/c38b4ab074d6.html",
+      "year": 2016,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "used",
+      "price": 9995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2016 Volkswagen Tiguanin Chilliwack",
+      "vin": "WVGJV7AX3GW594127",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/06fe1824c77a.html",
+      "year": 2016,
+      "make": "Volkswagen",
+      "model": "Tiguanin Chilliwack",
+      "condition": "used",
+      "price": 7995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Volkswagen Atlas Execlinein Chilliwack",
+      "vin": "1V2NR2CAXJC551787",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/de6736a24d5b.html",
       "year": 2018,
       "make": "Volkswagen",
-      "model": "Passat",
-      "condition": "used",
-      "price": 20995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Jeep Compass Sportin Chilliwack",
-      "vin": "3C4NJDAB0KT811975",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/75e9a2b81739.html",
-      "year": 2019,
-      "make": "Jeep",
-      "model": "Compass",
-      "condition": "used",
-      "price": 14995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Toyota Corolla Hatchbackin Chilliwack",
-      "vin": "JTNK4RBE0K3050095",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/186519eb2e80.html",
-      "year": 2019,
-      "make": "Toyota",
-      "model": "Corolla",
+      "model": "Atlas",
       "condition": "used"
+    },
+    {
+      "name": "2018 Volkswagen Tiguan Highlinein Chilliwack",
+      "vin": "3VV4B7AX7JM147982",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/a98cec3458df.html",
+      "year": 2018,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used",
+      "price": 22995.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2019 Volkswagen Atlas Execlinein Chilliwack",
@@ -762,14 +885,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Volkswagen Golf SportWagenin Chilliwack",
-      "vin": "3VW117AU0KM519431",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/968ee066f246.html",
+      "name": "2019 Volkswagen Golf GTIin Chilliwack",
+      "vin": "3VW5T7AU5KM021883",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/a28d3bec22db.html",
       "year": 2019,
       "make": "Volkswagen",
       "model": "Golf",
       "condition": "used",
-      "price": 16995.0,
+      "price": 22995.0,
       "price_currency": "CAD"
     },
     {
@@ -780,29 +903,18 @@
       "make": "Volkswagen",
       "model": "Jetta",
       "condition": "used",
-      "price": 24995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Ford Fusion Hybrid Titaniumin Chilliwack",
-      "vin": "3FA6P0RU7LR207118",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/609d81194b2c.html",
-      "year": 2020,
-      "make": "Ford",
-      "model": "Fusion Hybrid",
-      "condition": "used",
       "price": 19995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Mazda3 Sport GTin Chilliwack",
-      "vin": "JM1BPAMM2L1159141",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/5c16d3e8fb20.html",
-      "year": 2020,
-      "make": "Mazda3",
-      "model": "Sport GTin Chilliwack",
+      "name": "2019 Volkswagen Tiguan Highlinein Chilliwack",
+      "vin": "3VV4B7AX5KM169626",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/db06c2f79d05.html",
+      "year": 2019,
+      "make": "Volkswagen",
+      "model": "Tiguan",
       "condition": "used",
-      "price": 21995.0,
+      "price": 19995.0,
       "price_currency": "CAD"
     },
     {
@@ -813,7 +925,51 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "used",
-      "price": 28995.0,
+      "price": 26995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Volkswagen Tiguan Trendlinein Chilliwack",
+      "vin": "3VV0B7AX4LM075785",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/ecf7dbd2ce13.html",
+      "year": 2020,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used",
+      "price": 17995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Volkswagen Tiguanin Chilliwack",
+      "vin": "3VV2B7AX5LM172213",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/4ab54295bdf7.html",
+      "year": 2020,
+      "make": "Volkswagen",
+      "model": "Tiguanin Chilliwack",
+      "condition": "used",
+      "price": 23995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Volkswagen Tiguan Highlinein Chilliwack",
+      "vin": "3VV4B7AX9LM021741",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/132d5793fd00.html",
+      "year": 2020,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used",
+      "price": 26995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Volkswagen Atlas Cross Sport Highlinein Chilliwack",
+      "vin": "1V2BC2CAXMC237050",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/e4e9864bd294.html",
+      "year": 2021,
+      "make": "Volkswagen",
+      "model": "Atlas Cross Sport",
+      "condition": "used",
+      "price": 27995.0,
       "price_currency": "CAD"
     },
     {
@@ -824,38 +980,29 @@
       "make": "Volkswagen",
       "model": "ID.4",
       "condition": "used",
-      "price": 31995.0,
+      "price": 28995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Chevrolet Silverado 1500 LT Trail Bossin Chilliwack",
-      "vin": "3GCUDFET3NG638306",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/3e18dfd84722.html",
-      "year": 2022,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "used"
-    },
-    {
-      "name": "2022 Volkswagen Taos Highlinein Chilliwack",
-      "vin": "3VV2X7B20NM079557",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/828f51bdf9cf.html",
-      "year": 2022,
+      "name": "2021 Volkswagen Tiguanin Chilliwack",
+      "vin": "3VV2B7AXXMM076403",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/8d1ece9da4eb.html",
+      "year": 2021,
       "make": "Volkswagen",
-      "model": "Taos",
+      "model": "Tiguanin Chilliwack",
       "condition": "used",
-      "price": 22995.0,
+      "price": 24995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Volkswagen Taos Highlinein Chilliwack",
-      "vin": "3VV2X7B20NM026437",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/14e573598a33.html",
+      "name": "2022 Volkswagen Atlas Execlinein Chilliwack",
+      "vin": "1V2FR2CA4NC560110",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/52c930bf4c98.html",
       "year": 2022,
       "make": "Volkswagen",
-      "model": "Taos",
+      "model": "Atlas",
       "condition": "used",
-      "price": 23995.0,
+      "price": 38995.0,
       "price_currency": "CAD"
     },
     {
@@ -870,6 +1017,15 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 Volkswagen Tiguan Comfortlinein Chilliwack",
+      "vin": "3VV2B7AX8NM130279",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/711fa4bb6d6a.html",
+      "year": 2022,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used"
+    },
+    {
       "name": "2023 Ford F-150 ",
       "vin": "1FTEW1E88PFC69105",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/new/737a513b8fb1.html",
@@ -881,17 +1037,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Mitsubishi RVRin Chilliwack",
-      "vin": "JA4AHUAU4PU603066",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/95d001f9f821.html",
-      "year": 2023,
-      "make": "Mitsubishi",
-      "model": "RVRin Chilliwack",
-      "condition": "used",
-      "price": 20995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Volkswagen Atlas Highlinein Chilliwack",
       "vin": "1V2SR2CA1PC530967",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/bea0c1d80d8b.html",
@@ -899,7 +1044,7 @@
       "make": "Volkswagen",
       "model": "Atlas",
       "condition": "used",
-      "price": 41995.0,
+      "price": 36995.0,
       "price_currency": "CAD"
     },
     {
@@ -912,6 +1057,15 @@
       "condition": "used",
       "price": 18995.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Volkswagen Tiguan Comfortline R-Line Black Editionin Chilliwack",
+      "vin": "3VV8B7AX2PM096319",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/4d696d3478a9.html",
+      "year": 2023,
+      "make": "Volkswagen",
+      "model": "Tiguan Comfortline R-Line Black Editionin Chilliwack",
+      "condition": "used"
     },
     {
       "name": "2024 Chevrolet Colorado ",
@@ -987,7 +1141,7 @@
       "make": "Volkswagen",
       "model": "Atlas Cross Sport",
       "condition": "used",
-      "price": 46995.0,
+      "price": 43995.0,
       "price_currency": "CAD"
     },
     {
@@ -1010,6 +1164,17 @@
       "model": "Tiguan Comfortline R-Line Black Editionin Chilliwack",
       "condition": "used",
       "price": 38995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Volkswagen Tiguan Comfortline R-Line Black Editionin Chilliwack",
+      "vin": "3VV8B7AX0RM228514",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/11614c923dce.html",
+      "year": 2024,
+      "make": "Volkswagen",
+      "model": "Tiguan Comfortline R-Line Black Editionin Chilliwack",
+      "condition": "used",
+      "price": 34995.0,
       "price_currency": "CAD"
     },
     {
@@ -1123,17 +1288,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Volkswagen Atlas Execlinein Chilliwack",
-      "vin": "1V2FR2CA4SC537244",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/8ec96ecb1bc8.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "Atlas",
-      "condition": "used",
-      "price": 49995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Volkswagen Jetta Comfortlinein Chilliwack",
       "vin": "3VWEX7BU4SM092530",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/acb2dcbbdb34.html",
@@ -1142,28 +1296,6 @@
       "model": "Jetta",
       "condition": "used",
       "price": 28995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Volkswagen Taos Highlinein Chilliwack",
-      "vin": "3VV4C7B23SM020339",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/9c97df60333f.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used",
-      "price": 30995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Volkswagen Tiguan Comfortlinein Chilliwack",
-      "vin": "3VVMR7RM9SM008833",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/d7c499ea358f.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used",
-      "price": 37995.0,
       "price_currency": "CAD"
     },
     {
@@ -1198,14 +1330,36 @@
       "condition": "new"
     },
     {
-      "name": "2026 Volkswagen Atlas Execlinein Chilliwack",
-      "vin": "1V2FN2CA4TC543977",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/6662b3973c81.html",
+      "name": "2026 Volkswagen Taos Comfortline Black Editionin Chilliwack",
+      "vin": "3VV2C7B2XTM023649",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/3b330df14549.html",
       "year": 2026,
       "make": "Volkswagen",
-      "model": "Atlas",
+      "model": "Taos",
       "condition": "used",
-      "price": 64445.0,
+      "price": 29995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Volkswagen Taos Comfortline Black Editionin Chilliwack",
+      "vin": "3VV2C7B24TM018768",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/ef1e9795f7d4.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used",
+      "price": 29995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Volkswagen Tiguan Comfortline R-Line Black Editionin Chilliwack",
+      "vin": "3VVGR7RM6TM053162",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-volkswagen-mirror/used/8c1bed363ce8.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Tiguan Comfortline R-Line Black Editionin Chilliwack",
+      "condition": "used",
+      "price": 39995.0,
       "price_currency": "CAD"
     },
     {
